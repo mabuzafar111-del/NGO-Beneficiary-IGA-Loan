@@ -1,0 +1,6 @@
+{
+  "name": "NGO Beneficiary & IGA Loan Management System",
+  "description": "An offline-first, dual-language (Bangla & English) system for managing NGO beneficiaries, microfinance IGA loans, savings deposits/withdrawals, multi-mode collections, accounting books, and automated financial/defaulter reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
